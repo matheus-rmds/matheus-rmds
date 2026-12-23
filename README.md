@@ -21,4 +21,4 @@
  <a href="https://www.linkedin.com/mwlite/in/matheus-rocha-martins-de-souza-5a5170240" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>  
  
  # 💫 About Me:
-Bachelor's Degree In Computer Science<br>Fullstack Developer<br>How to contact me: matheusrmds2023@gmail.com
+Fullstack Developer<br>How to contact me: matheusrmds2023@gmail.com
